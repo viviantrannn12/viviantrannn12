@@ -1,16 +1,41 @@
-## Hi there 👋
 
-<!--
-**viviantrannn12/viviantrannn12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Vivian! ✿
 
-Here are some ideas to get you started:
+**Systems Design Engineering @ University of Waterloo**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently seeking Summer 2027 internships & co-op opportunities.
+
+I'm interested in the intersection of engineering, design, and technology, with a passion for creating intuitive, meaningful, and human-centred experiences.
+
+### What I'm exploring
+
+- UI/UX & Product Design
+- Software Development
+- Human-Centred Design
+
+
+### Languages & Tools
+
+**Programming & Web Development**  
+Python · C++ · HTML · CSS · Jupyter Notebook
+
+**Design & Prototyping**  
+Figma · Adobe InDesign · Adobe Express · Canva · Herff Jones eDesign · Miro
+
+**Development & Deployment**  
+Git · GitHub · Visual Studio Code · Vercel
+
+**Productivity & Data Analysis**  
+Microsoft Excel, Microsoft Teams, Microsoft Word
+
+### Featured Projects
+
+**[Vivian's Portfolio](https://vivians-portfolio-vert.vercel.app)**  
+An interactive digital sketchbook showcasing my projects, experiences, and creativity.
+
+**[Mother Tongue](https://github.com/viviantrannn12/mother-tongue)**  
+A digital experience designed to bridge language barriers and strengthen intergenerational connections.
+
+### Let's connect!
+
+[Portfolio](https://vivians-portfolio-vert.vercel.app) · [LinkedIn](YOUR_LINKEDIN_URL) · [Email](mailto:YOUR_EMAIL)
