@@ -5,15 +5,6 @@
 
 Currently seeking Summer 2027 internships & co-op opportunities.
 
-I'm interested in the intersection of engineering, design, and technology, with a passion for creating intuitive, meaningful, and human-centred experiences.
-
-
-### What I'm exploring
-
-- UI/UX & Product Design
-- Software Development
-- Human-Centred Design
-
 
 ### Languages & Tools
 
