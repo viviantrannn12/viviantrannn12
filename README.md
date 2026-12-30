@@ -12,7 +12,7 @@ Currently seeking Summer 2027 internships & co-op opportunities.
 Python · C++ · HTML · CSS · Jupyter Notebook
 
 **Design & Prototyping**  
-Figma · Adobe InDesign · Adobe Express · Canva · Herff Jones eDesign · Miro
+Figma Design · Figma Make · Adobe InDesign · Adobe Express · Canva · Herff Jones eDesign · Miro
 
 **Development & Deployment**  
 Git · GitHub · Visual Studio Code · Vercel
