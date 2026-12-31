@@ -29,6 +29,8 @@ An interactive digital sketchbook showcasing my projects, experiences, and creat
 **Mother Tongue — In Development**  
 A digital app designed to bridge language barriers and strengthen intergenerational connections.
 
+**Unbait — In Development**  
+A browser extension designed to uncover hidden fees, subscription traps, and manipulative online shopping practices.
 
 ### Let's connect!
 
