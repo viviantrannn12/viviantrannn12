@@ -27,7 +27,7 @@ Microsoft Excel, Microsoft Teams, Microsoft Word
 An interactive digital sketchbook showcasing my projects, experiences, and creativity.
 
 **Mother Tongue — In Development**  
-A digital experience designed to bridge language barriers and strengthen intergenerational connections.
+A digital app designed to bridge language barriers and strengthen intergenerational connections.
 
 
 ### Let's connect!
